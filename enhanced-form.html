@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced HTML5 Page with Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        header, section, footer {
+            margin-bottom: 2em;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 1em;
+        }
+        table, th, td {
+            border: 1px solid #333;
+            padding: 8px;
+            text-align: left;
+        }
+        fieldset {
+            margin-bottom: 1em;
+            padding: 1em;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-top: 0.5em;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 6px;
+            margin-top: 0.2em;
+        }
+        input[type="submit"] {
+            width: auto;
+            cursor: pointer;
+            background: #333;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HTML5 Elements Demonstration</h1>
+    <p>This page showcases lists, tables, media, and a complete HTML5 form with validation.</p>
+</header>
+
+<section>
+    <h2>My Favorite Programming Languages</h2>
+    <ul>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C++</li>
+        <li>HTML & CSS</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Top 3 Web Development Tools</h2>
+    <ol>
+        <li>Visual Studio Code</li>
+        <li>Git & GitHub</li>
+        <li>Figma</li>
+    </ol>
+</section>
+
+<section>
+    <h2>Comparison Table</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Tool</th>
+                <th>Type</th>
+                <th>Free/Paid</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>VS Code</td>
+                <td>IDE</td>
+                <td>Free</td>
+            </tr>
+            <tr>
+                <td>Adobe XD</td>
+                <td>Design Tool</td>
+                <td>Paid</td>
+            </tr>
+            <tr>
+                <td>Figma</td>
+                <td>Design Tool</td>
+                <td>Free/Paid</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section>
+    <h2>Media Example</h2>
+    <figure>
+        <img src="https://via.placeholder.com/400x200" alt="Sample Image">
+        <figcaption>A sample image displayed using HTML5 semantic tags.</figcaption>
+    </figure>
+    <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+</section>
+
+<section>
+    <h2>Registration Form</h2>
+    <form action="#" method="post">
+        
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Your full name" required minlength="3">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="+251..." pattern="^\+?\d{10,15}$" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Account Details</legend>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required minlength="5">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required minlength="8">
+
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password" name="confirm-password" required minlength="8">
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences</legend>
+            <label for="role">Role:</label>
+            <select id="role" name="role" required>
+                <option value="">--Select a role--</option>
+                <option value="student">Student</option>
+                <option value="developer">Developer</option>
+                <option value="designer">Designer</option>
+            </select>
+
+            <label>Subscribe to newsletter:</label>
+            <input type="radio" name="newsletter" value="yes" required> Yes
+            <input type="radio" name="newsletter" value="no" required> No
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Comments</legend>
+            <textarea name="comments" placeholder="Write your message here..." rows="4"></textarea>
+        </fieldset>
+
+        <input type="submit" value="Register">
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 HTML5 Demonstration Page</p>
+</footer>
+
+</body>
+</html>
